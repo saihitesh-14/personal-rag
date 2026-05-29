@@ -1,0 +1,5 @@
+anthropic
+chromadb
+pypdf
+python-dotenv
+google-genai

@@ -1,0 +1,20 @@
+# Secrets — NEVER upload these
+.env
+
+# Virtual environment — too big, machine-specific
+venv/
+
+# Vector database — generated data, not source code
+chroma_db/
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac junk
+.DS_Store
+
+# Jupyter (if you ever use it)
+.ipynb_checkpoints/
