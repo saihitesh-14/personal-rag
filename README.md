@@ -15,4 +15,4 @@ Python, pypdf, google-genai, ChromaDB, Anthropic Claude
 ## What I learned
 - How chunking splits documents into retrievable pieces
 - How embeddings turn text into vectors a database can search
-- How to debug API version mismatches and deprecated models
+- How to debug API version mismatches and deprecated models# personal-rag
